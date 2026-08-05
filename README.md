@@ -413,7 +413,7 @@ void printToSerial() {
 
 ---
 
-## ۹. README.md  گیت‌هاب
+## ۹.English
 
 ```markdown
 # Smart Greenhouse Monitoring & Irrigation System
